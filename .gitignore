@@ -1,0 +1,13 @@
+# Dépendances
+node_modules/
+
+# Fichiers d'environnement (Sécurité)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Fichiers de build Next.js
+.next/
+out/

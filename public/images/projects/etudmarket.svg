@@ -1,0 +1,45 @@
+<svg width="800" height="450" viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0b12"/><stop offset="100%" stop-color="#191933"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g1)"/>
+  <!-- barre navigateur -->
+  <rect width="800" height="34" fill="#131320"/>
+  <circle cx="20" cy="17" r="5" fill="#f87171"/><circle cx="38" cy="17" r="5" fill="#fbbf24"/><circle cx="56" cy="17" r="5" fill="#34d399"/>
+  <rect x="90" y="8" width="240" height="18" rx="9" fill="#24243a"/>
+  <!-- header app -->
+  <rect x="0" y="34" width="800" height="56" fill="#131320"/>
+  <text x="28" y="70" font-family="ui-sans-serif" font-size="22" font-weight="700" fill="#f1f1f7">EtudMarket</text>
+  <rect x="620" y="52" width="150" height="22" rx="11" fill="#4f46e5"/>
+  <!-- grille produits -->
+  <g>
+    <rect x="28" y="112" width="168" height="120" rx="10" fill="#191933" stroke="#24243a"/>
+    <rect x="44" y="126" width="136" height="66" rx="6" fill="#24243a"/>
+    <rect x="44" y="200" width="90" height="10" rx="5" fill="#818cf8"/>
+    <rect x="44" y="214" width="50" height="8" rx="4" fill="#4b4b63"/>
+
+    <rect x="212" y="112" width="168" height="120" rx="10" fill="#191933" stroke="#24243a"/>
+    <rect x="228" y="126" width="136" height="66" rx="6" fill="#24243a"/>
+    <rect x="228" y="200" width="90" height="10" rx="5" fill="#fbbf24"/>
+    <rect x="228" y="214" width="50" height="8" rx="4" fill="#4b4b63"/>
+
+    <rect x="396" y="112" width="168" height="120" rx="10" fill="#191933" stroke="#24243a"/>
+    <rect x="412" y="126" width="136" height="66" rx="6" fill="#24243a"/>
+    <rect x="412" y="200" width="90" height="10" rx="5" fill="#818cf8"/>
+    <rect x="412" y="214" width="50" height="8" rx="4" fill="#4b4b63"/>
+
+    <rect x="580" y="112" width="192" height="120" rx="10" fill="#191933" stroke="#24243a"/>
+    <rect x="596" y="126" width="160" height="66" rx="6" fill="#24243a"/>
+    <rect x="596" y="200" width="90" height="10" rx="5" fill="#fbbf24"/>
+    <rect x="596" y="214" width="50" height="8" rx="4" fill="#4b4b63"/>
+  </g>
+  <g>
+    <rect x="28" y="252" width="168" height="120" rx="10" fill="#191933" stroke="#24243a"/>
+    <rect x="212" y="252" width="168" height="120" rx="10" fill="#191933" stroke="#24243a"/>
+    <rect x="396" y="252" width="168" height="120" rx="10" fill="#191933" stroke="#24243a"/>
+    <rect x="580" y="252" width="192" height="120" rx="10" fill="#191933" stroke="#24243a"/>
+  </g>
+  <text x="400" y="420" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" fill="#6b6b85">aperçu illustratif — à remplacer par une capture d'écran réelle</text>
+</svg>
